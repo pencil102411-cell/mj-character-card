@@ -1,3 +1,6 @@
+> **本仓库已并入 [mj-v9-prompts](https://github.com/pencil102411-cell/mj-v9-prompts)，不再单独更新。**
+> 新的安装和更新方法见新仓库的 README。这里保留旧版本供查阅，已设为只读归档。
+
 # mj-character-card
 
 **MJ V9 三格角色资产卡**：把角色设定写成一整段能直接贴进 Midjourney V9 的提示词，一次出一张 16:9 角色卡——左 1/4 正面全身、中 1/4 背面全身、右 1/2 正脸大特写，连续灰底、没有分割线。
