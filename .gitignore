@@ -1,0 +1,13 @@
+# 出图、角色档案和临时文件放在用户自己的项目目录，不入库
+/角色档案/
+/output/
+/outputs/
+/tmp/
+*_单脸.png
+
+.env
+.env.*
+__pycache__/
+*.py[cod]
+Thumbs.db
+.DS_Store
